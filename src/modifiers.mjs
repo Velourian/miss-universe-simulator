@@ -48,3 +48,31 @@ export function popularityModifierRate(ratingTenths, modifierRules) {
 export function organizationalFavorModifierRate(ratingTenths, modifierRules) {
   return symmetricModifierRate(ratingTenths, modifierRules, "organizationalFavor");
 }
+
+// Initialize separate dynamic state. The generated scoring attributes remain
+// unchanged; individual popularity varies independently of scoring talent.
+export function initializeModifierState(profile, modifierRules, random = Math.random) {
+  const setup = modifierRules?.initialization;
+  const base = profile?.attributes?.composure;
+  const tier = profile?.tier;
+  if (!Number.isInteger(base) || base < 0 || base > 100 || typeof random !== "function") {
+    throw new RangeError("Invalid contestant composure or random source");
+  }
+  const sash = sashFactorForTier(tier, modifierRules.sashFactor);
+  const means = setup?.popularity?.meanTenthsByTier;
+  const mean = means && Object.hasOwn(means, tier) ? means[tier] : undefined;
+  const sd = setup?.popularity?.standardDeviationTenths;
+  const favor = setup?.organizationalFavorTenths;
+  if (!Number.isFinite(mean) || mean < 0 || mean > 100 || !Number.isFinite(sd) || sd < 0 ||
+      !Number.isInteger(favor) || favor < 0 || favor > 100) {
+    throw new RangeError("Invalid modifier initialization settings");
+  }
+  const sample = mean + sd * Math.sqrt(-2 * Math.log(1-random())) * Math.cos(2*Math.PI*random());
+  return {
+    baseComposureTenths: base,
+    currentComposureTenths: base,
+    sashFactorTenths: sash.ratingTenths,
+    popularityTenths: Math.round(Math.min(100,Math.max(0,sample))),
+    organizationalFavorTenths: favor
+  };
+}

@@ -437,6 +437,26 @@
       "maxModifierBasisPoints": 100,
       "source": "current-organizational-favor"
     },
-    "applicationOrderStatus": "pending"
+    "applicationOrderStatus": "pending",
+    "initialization": {
+      "status": "approved-approach-provisional-popularity-distribution",
+      "baseComposure": "generated-contestant-composure",
+      "currentComposure": "start-at-base",
+      "sashFactor": "fixed-by-tier",
+      "organizationalFavorTenths": 50,
+      "popularity": {
+        "method": "tier-influenced-random",
+        "parametersStatus": "provisional",
+        "meanTenthsByTier": {
+          "diamond": 70,
+          "gold": 65,
+          "silver": 60,
+          "green": 55,
+          "orange": 50,
+          "red": 45
+        },
+        "standardDeviationTenths": 20
+      }
+    }
   }
 }
