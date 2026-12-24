@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { baselinePerformance } from "../src/scoring.mjs";
 import { formatAttributeRating } from "../src/ratings.mjs";
-import { sashFactorForTier, composureModifierRate } from "../src/modifiers.mjs";
+import { sashFactorForTier, composureModifierRate, popularityModifierRate, organizationalFavorModifierRate } from "../src/modifiers.mjs";
 
 const config = JSON.parse(readFileSync(new URL("../data/game-rules.json", import.meta.url), "utf8"));
 const roster = JSON.parse(readFileSync(new URL("../data/delegations.json", import.meta.url), "utf8"));
@@ -66,4 +66,10 @@ for (const [rating,rate] of [[0,-0.3],[25,-0.15],[50,0],[75,0.025],[100,0.05]]) 
   assert.equal(composureModifierRate(rating, config.modifierRules),rate);
 }
 assert.throws(() => composureModifierRate(-1,config.modifierRules));
+for (const [rating,popularity,favor] of [[0,-0.005,-0.01],[25,-0.0025,-0.005],[50,0,0],[75,0.0025,0.005],[100,0.005,0.01]]) {
+  assert.equal(popularityModifierRate(rating,config.modifierRules),popularity);
+  assert.equal(organizationalFavorModifierRate(rating,config.modifierRules),favor);
+}
+assert.throws(() => popularityModifierRate(101,config.modifierRules));
+assert.throws(() => organizationalFavorModifierRate(-1,config.modifierRules));
 console.log("Design foundation checks passed.");

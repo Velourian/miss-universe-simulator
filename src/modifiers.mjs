@@ -25,3 +25,26 @@ export function composureModifierRate(currentComposureTenths, modifierRules) {
     max * (currentComposureTenths-neutral)/(100-neutral);
   return basisPoints / 10000;
 }
+
+// The two remaining dynamic ratings follow symmetric linear curves centered
+// at the common neutral point. Curves are still separate from score application.
+function symmetricModifierRate(ratingTenths, modifierRules, key) {
+  if (!Number.isInteger(ratingTenths) || ratingTenths < 0 || ratingTenths > 100) {
+    throw new RangeError("Invalid modifier rating");
+  }
+  const neutral = modifierRules?.neutralRatingTenths;
+  const min = modifierRules?.[key]?.minModifierBasisPoints;
+  const max = modifierRules?.[key]?.maxModifierBasisPoints;
+  if (neutral !== 50 || !Number.isInteger(max) || max < 0 || min !== -max) {
+    throw new RangeError("Invalid symmetric modifier curve: " + key);
+  }
+  return (ratingTenths - neutral) * max / neutral / 10000;
+}
+
+export function popularityModifierRate(ratingTenths, modifierRules) {
+  return symmetricModifierRate(ratingTenths, modifierRules, "popularity");
+}
+
+export function organizationalFavorModifierRate(ratingTenths, modifierRules) {
+  return symmetricModifierRate(ratingTenths, modifierRules, "organizationalFavor");
+}

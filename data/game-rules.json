@@ -424,10 +424,18 @@
       "source": "current-composure"
     },
     "popularity": {
-      "status": "curve-pending"
+      "status": "confirmed-default",
+      "curve": "linear",
+      "minModifierBasisPoints": -50,
+      "maxModifierBasisPoints": 50,
+      "source": "current-popularity"
     },
     "organizationalFavor": {
-      "status": "curve-pending"
+      "status": "confirmed-default",
+      "curve": "linear",
+      "minModifierBasisPoints": -100,
+      "maxModifierBasisPoints": 100,
+      "source": "current-organizational-favor"
     },
     "applicationOrderStatus": "pending"
   }
