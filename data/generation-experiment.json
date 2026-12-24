@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "status": "provisional-balancing-experiment",
+  "description": "Shared individual potential, tier-dependent preparation, and emergent skill strengths. These numbers are experimental, not approved game rules.",
+  "potential": { "mean": 80, "sd": 10 },
+  "preparationByTier": {
+    "diamond": { "mean": 88, "sd": 5 },
+    "gold": { "mean": 84, "sd": 6 },
+    "silver": { "mean": 80, "sd": 7 },
+    "green": { "mean": 76, "sd": 8 },
+    "orange": { "mean": 72, "sd": 10 },
+    "red": { "mean": 68, "sd": 12 }
+  },
+  "preparationSensitivity": { "high": 0.7, "moderate": 0.4, "low": 0.1 },
+  "specialtySD": 6,
+  "individualVariationSD": 6,
+  "attributes": {
+    "runway": { "sensitivity": "high", "domain": "stage" },
+    "stagePresence": { "sensitivity": "high", "domain": "stage" },
+    "fitness": { "sensitivity": "moderate", "domain": "stage" },
+    "dynamism": { "sensitivity": "moderate", "domain": "stage" },
+    "elegance": { "sensitivity": "high", "domain": "stage" },
+    "communication": { "sensitivity": "moderate", "domain": "speaking" },
+    "substance": { "sensitivity": "low", "domain": "speaking" },
+    "authenticity": { "sensitivity": "low", "domain": "speaking" },
+    "quickThinking": { "sensitivity": "moderate", "domain": "speaking" },
+    "wardrobeStyling": { "sensitivity": "high", "domain": "none" },
+    "composure": { "sensitivity": "moderate", "domain": "none" }
+  }
+}

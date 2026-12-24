@@ -247,7 +247,9 @@
     "mode": "shared-potential-with-individual-variation",
     "tierInfluence": "attribute-dependent",
     "sameMaximumPotentialForEveryTier": true,
-    "parametersStatus": "undecided"
+    "parametersStatus": "provisional-experiment",
+    "attributeStrengths": "emergent-no-preassigned-archetypes",
+    "experimentFile": "data/generation-experiment.json"
   },
   "visibility": "configurable"
 }

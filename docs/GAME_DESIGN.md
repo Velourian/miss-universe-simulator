@@ -28,7 +28,7 @@ Profiles must be fictional and coherent; age computed from birth date and editio
 
 Option B: generate an overall individual potential, then individual strengths and weaknesses around it. Delegation tier influences preparation and resource-dependent attributes more than individual traits; all tiers can generate exceptional contestants. Do not evaluate nationality as innate talent. Use shared potential plus individual variation, not independent uniform random attributes.
 
-Proposed sensitivity (not locked): high = Runway, Stage Presence, Elegance, Wardrobe/Styling; moderate = Dynamism, Fitness, Communication, Quick Thinking, Composure; low = Substance, Authenticity. Proposed preparation averages 88, 84, 80, 76, 72, 68 in descending tier order, with wider variation for lower tiers. These are test values, not runtime rules. Exact distributions, correlations, bounds and generated archetypes vs emergent profiles are open. Sash Factor is inherited from tier, Popularity and Organizational Favor should be initialized separately and evolve through the pageant.
+Proposed sensitivity (not locked): high = Runway, Stage Presence, Elegance, Wardrobe/Styling; moderate = Dynamism, Fitness, Communication, Quick Thinking, Composure; low = Substance, Authenticity. Proposed preparation averages 88, 84, 80, 76, 72, 68 in descending tier order, with wider variation for lower tiers. These are test values, not runtime rules. Option B (emergent strengths, no predefined archetypes) is now approved. Exact distributions, correlations and bounds are open. The initial isolated prototype and its statistical results are documented in [GENERATION_EXPERIMENT.md](GENERATION_EXPERIMENT.md). Descriptive labels may be added later based on generated abilities, without scoring effects. Sash Factor is inherited from tier, Popularity and Organizational Favor should be initialized separately and evolve through the pageant.
 
 ## 4. Fourteen principal attributes (agreed)
 
@@ -94,7 +94,7 @@ Recommended timeline: arrivals and registration; orientation/portraits; official
 This first checkpoint adds the agreed rules and roster, and a dependency-free JavaScript baseline performance function. The underlying engine remains unfinished; no website or GitHub Pages activation yet.
 
 Next:
-1. Build procedural attribute generation and statistical test harness; calibrate tier means, spreads and correlations. Confirm archetype choice and country-specific biographical datasets.
+1. Calibrate the experimental procedural competitive-attribute generator and statistical test harness. Confirm tier means, spreads and correlations, then build country-specific biographical datasets.
 2. Implement and balance the four modifiers; avoid runaway momentum and cap-related ties.
 3. Implement judge preferences, score variation, aggregation, tie-breaking and configurable competition formats.
 4. Build progression, awards, savings, and original user interface. Test end-to-end across formats, and publish when ready.
@@ -102,7 +102,7 @@ Next:
 
 ## 9. Open decisions checklist
 
-- [ ] Exact generation distributions, tier sensitivity and archetypes.
+- [ ] Exact generation distributions and tier sensitivity (emergent strengths are confirmed).
 - [ ] Identity/flag/name data for Congo and Persia; country-specific generated name and hometown datasets.
 - [ ] Opening Statement inclusion and weights; prepared versus impromptu statements.
 - [ ] All modifier curves, strength and calculation order; Sash Factor numeric mapping.
