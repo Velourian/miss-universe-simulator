@@ -1,0 +1,895 @@
+{
+  "schemaVersion": 1,
+  "description": "User-supplied fictional simulator delegation roster. Tier assignments are game parameters, not real-world evaluations.",
+  "tiers": [
+    {
+      "id": "diamond",
+      "name": "Diamond",
+      "count": 5
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "count": 9
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "count": 6
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "count": 18
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "count": 41
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "count": 92
+    }
+  ],
+  "delegations": [
+    {
+      "id": "brazil",
+      "name": "Brazil",
+      "tier": "diamond"
+    },
+    {
+      "id": "philippines",
+      "name": "Philippines",
+      "tier": "diamond"
+    },
+    {
+      "id": "puerto-rico",
+      "name": "Puerto Rico",
+      "tier": "diamond"
+    },
+    {
+      "id": "united-states",
+      "name": "United States",
+      "tier": "diamond"
+    },
+    {
+      "id": "venezuela",
+      "name": "Venezuela",
+      "tier": "diamond"
+    },
+    {
+      "id": "australia",
+      "name": "Australia",
+      "tier": "gold"
+    },
+    {
+      "id": "colombia",
+      "name": "Colombia",
+      "tier": "gold"
+    },
+    {
+      "id": "dominican-republic",
+      "name": "Dominican Republic",
+      "tier": "gold"
+    },
+    {
+      "id": "france",
+      "name": "France",
+      "tier": "gold"
+    },
+    {
+      "id": "india",
+      "name": "India",
+      "tier": "gold"
+    },
+    {
+      "id": "mexico",
+      "name": "Mexico",
+      "tier": "gold"
+    },
+    {
+      "id": "south-africa",
+      "name": "South Africa",
+      "tier": "gold"
+    },
+    {
+      "id": "spain",
+      "name": "Spain",
+      "tier": "gold"
+    },
+    {
+      "id": "thailand",
+      "name": "Thailand",
+      "tier": "gold"
+    },
+    {
+      "id": "canada",
+      "name": "Canada",
+      "tier": "silver"
+    },
+    {
+      "id": "indonesia",
+      "name": "Indonesia",
+      "tier": "silver"
+    },
+    {
+      "id": "jamaica",
+      "name": "Jamaica",
+      "tier": "silver"
+    },
+    {
+      "id": "japan",
+      "name": "Japan",
+      "tier": "silver"
+    },
+    {
+      "id": "peru",
+      "name": "Peru",
+      "tier": "silver"
+    },
+    {
+      "id": "vietnam",
+      "name": "Vietnam",
+      "tier": "silver"
+    },
+    {
+      "id": "argentina",
+      "name": "Argentina",
+      "tier": "green"
+    },
+    {
+      "id": "chile",
+      "name": "Chile",
+      "tier": "green"
+    },
+    {
+      "id": "curacao",
+      "name": "Curaçao",
+      "tier": "green"
+    },
+    {
+      "id": "czech-republic",
+      "name": "Czech Republic",
+      "tier": "green"
+    },
+    {
+      "id": "england",
+      "name": "England",
+      "tier": "green"
+    },
+    {
+      "id": "greece",
+      "name": "Greece",
+      "tier": "green"
+    },
+    {
+      "id": "italy",
+      "name": "Italy",
+      "tier": "green"
+    },
+    {
+      "id": "netherlands",
+      "name": "Netherlands",
+      "tier": "green"
+    },
+    {
+      "id": "new-zealand",
+      "name": "New Zealand",
+      "tier": "green"
+    },
+    {
+      "id": "nicaragua",
+      "name": "Nicaragua",
+      "tier": "green"
+    },
+    {
+      "id": "paraguay",
+      "name": "Paraguay",
+      "tier": "green"
+    },
+    {
+      "id": "poland",
+      "name": "Poland",
+      "tier": "green"
+    },
+    {
+      "id": "russia",
+      "name": "Russia",
+      "tier": "green"
+    },
+    {
+      "id": "scotland",
+      "name": "Scotland",
+      "tier": "green"
+    },
+    {
+      "id": "sweden",
+      "name": "Sweden",
+      "tier": "green"
+    },
+    {
+      "id": "trinidad-and-tobago",
+      "name": "Trinidad and Tobago",
+      "tier": "green"
+    },
+    {
+      "id": "ukraine",
+      "name": "Ukraine",
+      "tier": "green"
+    },
+    {
+      "id": "wales",
+      "name": "Wales",
+      "tier": "green"
+    },
+    {
+      "id": "albania",
+      "name": "Albania",
+      "tier": "orange"
+    },
+    {
+      "id": "angola",
+      "name": "Angola",
+      "tier": "orange"
+    },
+    {
+      "id": "aruba",
+      "name": "Aruba",
+      "tier": "orange"
+    },
+    {
+      "id": "austria",
+      "name": "Austria",
+      "tier": "orange"
+    },
+    {
+      "id": "belgium",
+      "name": "Belgium",
+      "tier": "orange"
+    },
+    {
+      "id": "bolivia",
+      "name": "Bolivia",
+      "tier": "orange"
+    },
+    {
+      "id": "botswana",
+      "name": "Botswana",
+      "tier": "orange"
+    },
+    {
+      "id": "china",
+      "name": "China",
+      "tier": "orange"
+    },
+    {
+      "id": "costa-rica",
+      "name": "Costa Rica",
+      "tier": "orange"
+    },
+    {
+      "id": "cote-divoire",
+      "name": "Côte d'Ivoire",
+      "tier": "orange"
+    },
+    {
+      "id": "croatia",
+      "name": "Croatia",
+      "tier": "orange"
+    },
+    {
+      "id": "cuba",
+      "name": "Cuba",
+      "tier": "orange"
+    },
+    {
+      "id": "denmark",
+      "name": "Denmark",
+      "tier": "orange"
+    },
+    {
+      "id": "ecuador",
+      "name": "Ecuador",
+      "tier": "orange"
+    },
+    {
+      "id": "el-salvador",
+      "name": "El Salvador",
+      "tier": "orange"
+    },
+    {
+      "id": "finland",
+      "name": "Finland",
+      "tier": "orange"
+    },
+    {
+      "id": "germany",
+      "name": "Germany",
+      "tier": "orange"
+    },
+    {
+      "id": "guatemala",
+      "name": "Guatemala",
+      "tier": "orange"
+    },
+    {
+      "id": "haiti",
+      "name": "Haiti",
+      "tier": "orange"
+    },
+    {
+      "id": "hong-kong",
+      "name": "Hong Kong",
+      "tier": "orange"
+    },
+    {
+      "id": "hungary",
+      "name": "Hungary",
+      "tier": "orange"
+    },
+    {
+      "id": "iceland",
+      "name": "Iceland",
+      "tier": "orange"
+    },
+    {
+      "id": "ireland",
+      "name": "Ireland",
+      "tier": "orange"
+    },
+    {
+      "id": "israel",
+      "name": "Israel",
+      "tier": "orange"
+    },
+    {
+      "id": "kenya",
+      "name": "Kenya",
+      "tier": "orange"
+    },
+    {
+      "id": "kosovo",
+      "name": "Kosovo",
+      "tier": "orange"
+    },
+    {
+      "id": "lebanon",
+      "name": "Lebanon",
+      "tier": "orange"
+    },
+    {
+      "id": "monaco",
+      "name": "Monaco",
+      "tier": "orange"
+    },
+    {
+      "id": "namibia",
+      "name": "Namibia",
+      "tier": "orange"
+    },
+    {
+      "id": "nepal",
+      "name": "Nepal",
+      "tier": "orange"
+    },
+    {
+      "id": "nigeria",
+      "name": "Nigeria",
+      "tier": "orange"
+    },
+    {
+      "id": "northern-ireland",
+      "name": "Northern Ireland",
+      "tier": "orange"
+    },
+    {
+      "id": "norway",
+      "name": "Norway",
+      "tier": "orange"
+    },
+    {
+      "id": "panama",
+      "name": "Panama",
+      "tier": "orange"
+    },
+    {
+      "id": "portugal",
+      "name": "Portugal",
+      "tier": "orange"
+    },
+    {
+      "id": "singapore",
+      "name": "Singapore",
+      "tier": "orange"
+    },
+    {
+      "id": "south-korea",
+      "name": "South Korea",
+      "tier": "orange"
+    },
+    {
+      "id": "switzerland",
+      "name": "Switzerland",
+      "tier": "orange"
+    },
+    {
+      "id": "taiwan",
+      "name": "Taiwan",
+      "tier": "orange"
+    },
+    {
+      "id": "turkey",
+      "name": "Turkey",
+      "tier": "orange"
+    },
+    {
+      "id": "zimbabwe",
+      "name": "Zimbabwe",
+      "tier": "orange"
+    },
+    {
+      "id": "american-samoa",
+      "name": "American Samoa",
+      "tier": "red"
+    },
+    {
+      "id": "andorra",
+      "name": "Andorra",
+      "tier": "red"
+    },
+    {
+      "id": "armenia",
+      "name": "Armenia",
+      "tier": "red"
+    },
+    {
+      "id": "azerbaijan",
+      "name": "Azerbaijan",
+      "tier": "red"
+    },
+    {
+      "id": "bahamas",
+      "name": "Bahamas",
+      "tier": "red"
+    },
+    {
+      "id": "bahrain",
+      "name": "Bahrain",
+      "tier": "red"
+    },
+    {
+      "id": "bangladesh",
+      "name": "Bangladesh",
+      "tier": "red"
+    },
+    {
+      "id": "barbados",
+      "name": "Barbados",
+      "tier": "red"
+    },
+    {
+      "id": "belarus",
+      "name": "Belarus",
+      "tier": "red"
+    },
+    {
+      "id": "belize",
+      "name": "Belize",
+      "tier": "red"
+    },
+    {
+      "id": "bermuda",
+      "name": "Bermuda",
+      "tier": "red"
+    },
+    {
+      "id": "bhutan",
+      "name": "Bhutan",
+      "tier": "red"
+    },
+    {
+      "id": "bonaire",
+      "name": "Bonaire",
+      "tier": "red"
+    },
+    {
+      "id": "bosnia-and-herzegovina",
+      "name": "Bosnia and Herzegovina",
+      "tier": "red"
+    },
+    {
+      "id": "british-virgin-islands",
+      "name": "British Virgin Islands",
+      "tier": "red"
+    },
+    {
+      "id": "bulgaria",
+      "name": "Bulgaria",
+      "tier": "red"
+    },
+    {
+      "id": "cambodia",
+      "name": "Cambodia",
+      "tier": "red"
+    },
+    {
+      "id": "cameroon",
+      "name": "Cameroon",
+      "tier": "red"
+    },
+    {
+      "id": "cape-verde",
+      "name": "Cape Verde",
+      "tier": "red"
+    },
+    {
+      "id": "cayman-islands",
+      "name": "Cayman Islands",
+      "tier": "red"
+    },
+    {
+      "id": "congo",
+      "name": "Congo",
+      "tier": "red",
+      "identityStatus": "needs-clarification"
+    },
+    {
+      "id": "cook-islands",
+      "name": "Cook Islands",
+      "tier": "red"
+    },
+    {
+      "id": "cyprus",
+      "name": "Cyprus",
+      "tier": "red"
+    },
+    {
+      "id": "egypt",
+      "name": "Egypt",
+      "tier": "red"
+    },
+    {
+      "id": "equatorial-guinea",
+      "name": "Equatorial Guinea",
+      "tier": "red"
+    },
+    {
+      "id": "eritrea",
+      "name": "Eritrea",
+      "tier": "red"
+    },
+    {
+      "id": "estonia",
+      "name": "Estonia",
+      "tier": "red"
+    },
+    {
+      "id": "ethiopia",
+      "name": "Ethiopia",
+      "tier": "red"
+    },
+    {
+      "id": "fiji",
+      "name": "Fiji",
+      "tier": "red"
+    },
+    {
+      "id": "georgia",
+      "name": "Georgia",
+      "tier": "red"
+    },
+    {
+      "id": "ghana",
+      "name": "Ghana",
+      "tier": "red"
+    },
+    {
+      "id": "gibraltar",
+      "name": "Gibraltar",
+      "tier": "red"
+    },
+    {
+      "id": "greenland",
+      "name": "Greenland",
+      "tier": "red"
+    },
+    {
+      "id": "guadeloupe",
+      "name": "Guadeloupe",
+      "tier": "red"
+    },
+    {
+      "id": "guam",
+      "name": "Guam",
+      "tier": "red"
+    },
+    {
+      "id": "guinea",
+      "name": "Guinea",
+      "tier": "red"
+    },
+    {
+      "id": "guyana",
+      "name": "Guyana",
+      "tier": "red"
+    },
+    {
+      "id": "honduras",
+      "name": "Honduras",
+      "tier": "red"
+    },
+    {
+      "id": "iraq",
+      "name": "Iraq",
+      "tier": "red"
+    },
+    {
+      "id": "jordan",
+      "name": "Jordan",
+      "tier": "red"
+    },
+    {
+      "id": "kazakhstan",
+      "name": "Kazakhstan",
+      "tier": "red"
+    },
+    {
+      "id": "kyrgyzstan",
+      "name": "Kyrgyzstan",
+      "tier": "red"
+    },
+    {
+      "id": "laos",
+      "name": "Laos",
+      "tier": "red"
+    },
+    {
+      "id": "latvia",
+      "name": "Latvia",
+      "tier": "red"
+    },
+    {
+      "id": "lesotho",
+      "name": "Lesotho",
+      "tier": "red"
+    },
+    {
+      "id": "liberia",
+      "name": "Liberia",
+      "tier": "red"
+    },
+    {
+      "id": "lithuania",
+      "name": "Lithuania",
+      "tier": "red"
+    },
+    {
+      "id": "luxembourg",
+      "name": "Luxembourg",
+      "tier": "red"
+    },
+    {
+      "id": "macau",
+      "name": "Macau",
+      "tier": "red"
+    },
+    {
+      "id": "madagascar",
+      "name": "Madagascar",
+      "tier": "red"
+    },
+    {
+      "id": "malaysia",
+      "name": "Malaysia",
+      "tier": "red"
+    },
+    {
+      "id": "maldives",
+      "name": "Maldives",
+      "tier": "red"
+    },
+    {
+      "id": "malta",
+      "name": "Malta",
+      "tier": "red"
+    },
+    {
+      "id": "martinique",
+      "name": "Martinique",
+      "tier": "red"
+    },
+    {
+      "id": "mauritius",
+      "name": "Mauritius",
+      "tier": "red"
+    },
+    {
+      "id": "mayotte",
+      "name": "Mayotte",
+      "tier": "red"
+    },
+    {
+      "id": "moldova",
+      "name": "Moldova",
+      "tier": "red"
+    },
+    {
+      "id": "mongolia",
+      "name": "Mongolia",
+      "tier": "red"
+    },
+    {
+      "id": "montenegro",
+      "name": "Montenegro",
+      "tier": "red"
+    },
+    {
+      "id": "morocco",
+      "name": "Morocco",
+      "tier": "red"
+    },
+    {
+      "id": "myanmar",
+      "name": "Myanmar",
+      "tier": "red"
+    },
+    {
+      "id": "north-macedonia",
+      "name": "North Macedonia",
+      "tier": "red"
+    },
+    {
+      "id": "northern-mariana-islands",
+      "name": "Northern Mariana Islands",
+      "tier": "red"
+    },
+    {
+      "id": "pakistan",
+      "name": "Pakistan",
+      "tier": "red"
+    },
+    {
+      "id": "palestine",
+      "name": "Palestine",
+      "tier": "red"
+    },
+    {
+      "id": "papua-new-guinea",
+      "name": "Papua New Guinea",
+      "tier": "red"
+    },
+    {
+      "id": "persia",
+      "name": "Persia",
+      "tier": "red",
+      "identityStatus": "needs-clarification"
+    },
+    {
+      "id": "romania",
+      "name": "Romania",
+      "tier": "red"
+    },
+    {
+      "id": "rwanda",
+      "name": "Rwanda",
+      "tier": "red"
+    },
+    {
+      "id": "saint-lucia",
+      "name": "Saint Lucia",
+      "tier": "red"
+    },
+    {
+      "id": "samoa",
+      "name": "Samoa",
+      "tier": "red"
+    },
+    {
+      "id": "senegal",
+      "name": "Senegal",
+      "tier": "red"
+    },
+    {
+      "id": "serbia",
+      "name": "Serbia",
+      "tier": "red"
+    },
+    {
+      "id": "seychelles",
+      "name": "Seychelles",
+      "tier": "red"
+    },
+    {
+      "id": "sierra-leone",
+      "name": "Sierra Leone",
+      "tier": "red"
+    },
+    {
+      "id": "sint-maarten",
+      "name": "Sint Maarten",
+      "tier": "red"
+    },
+    {
+      "id": "slovakia",
+      "name": "Slovakia",
+      "tier": "red"
+    },
+    {
+      "id": "slovenia",
+      "name": "Slovenia",
+      "tier": "red"
+    },
+    {
+      "id": "somalia",
+      "name": "Somalia",
+      "tier": "red"
+    },
+    {
+      "id": "sri-lanka",
+      "name": "Sri Lanka",
+      "tier": "red"
+    },
+    {
+      "id": "suriname",
+      "name": "Suriname",
+      "tier": "red"
+    },
+    {
+      "id": "tajikistan",
+      "name": "Tajikistan",
+      "tier": "red"
+    },
+    {
+      "id": "tanzania",
+      "name": "Tanzania",
+      "tier": "red"
+    },
+    {
+      "id": "tunisia",
+      "name": "Tunisia",
+      "tier": "red"
+    },
+    {
+      "id": "turkmenistan",
+      "name": "Turkmenistan",
+      "tier": "red"
+    },
+    {
+      "id": "turks-and-caicos-islands",
+      "name": "Turks and Caicos Islands",
+      "tier": "red"
+    },
+    {
+      "id": "us-virgin-islands",
+      "name": "U.S. Virgin Islands",
+      "tier": "red"
+    },
+    {
+      "id": "uganda",
+      "name": "Uganda",
+      "tier": "red"
+    },
+    {
+      "id": "united-arab-emirates",
+      "name": "United Arab Emirates",
+      "tier": "red"
+    },
+    {
+      "id": "uruguay",
+      "name": "Uruguay",
+      "tier": "red"
+    },
+    {
+      "id": "uzbekistan",
+      "name": "Uzbekistan",
+      "tier": "red"
+    },
+    {
+      "id": "zambia",
+      "name": "Zambia",
+      "tier": "red"
+    }
+  ]
+}

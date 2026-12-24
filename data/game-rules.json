@@ -1,0 +1,253 @@
+{
+  "schemaVersion": 1,
+  "status": "design-foundation",
+  "attributes": {
+    "scale": {
+      "min": 0,
+      "max": 100
+    },
+    "items": [
+      {
+        "id": "runway",
+        "name": "Runway",
+        "role": "personal-scoring",
+        "description": "Walking technique, posture, posing, turns and movement execution."
+      },
+      {
+        "id": "stagePresence",
+        "name": "Stage Presence",
+        "role": "personal-scoring",
+        "description": "Command of attention, charisma and projection."
+      },
+      {
+        "id": "fitness",
+        "name": "Fitness",
+        "role": "personal-scoring",
+        "description": "Abstract physical presentation and conditioning; not derived from body measurements or health metrics."
+      },
+      {
+        "id": "dynamism",
+        "name": "Dynamism",
+        "role": "personal-scoring",
+        "description": "Energy, vitality, fluidity and expressiveness."
+      },
+      {
+        "id": "elegance",
+        "name": "Elegance",
+        "role": "personal-scoring",
+        "description": "Grace, sophistication and refinement."
+      },
+      {
+        "id": "communication",
+        "name": "Communication",
+        "role": "personal-scoring",
+        "description": "Articulation, clarity, eloquence and effectiveness of delivery."
+      },
+      {
+        "id": "substance",
+        "name": "Substance",
+        "role": "personal-scoring",
+        "description": "Depth, relevance, knowledge and meaningfulness of responses."
+      },
+      {
+        "id": "authenticity",
+        "name": "Authenticity",
+        "role": "personal-scoring",
+        "description": "Sincerity, individuality and genuineness."
+      },
+      {
+        "id": "quickThinking",
+        "name": "Quick Thinking",
+        "role": "personal-scoring",
+        "description": "Ability to formulate effective responses spontaneously."
+      },
+      {
+        "id": "wardrobeStyling",
+        "name": "Wardrobe/Styling",
+        "role": "external-scoring",
+        "description": "Quality, suitability and coordination of wardrobe and styling."
+      },
+      {
+        "id": "composure",
+        "name": "Composure",
+        "role": "personal-modifier",
+        "description": "Mental resilience; current composure modifies overall performance without changing underlying criteria."
+      },
+      {
+        "id": "sashFactor",
+        "name": "Sash Factor",
+        "role": "background-modifier",
+        "description": "Delegation reputation; derived from competitive tier."
+      },
+      {
+        "id": "popularity",
+        "name": "Popularity",
+        "role": "public-modifier",
+        "description": "Public recognition, enthusiasm and support for the individual delegate."
+      },
+      {
+        "id": "organizationalFavor",
+        "name": "Organizational Favor",
+        "role": "institutional-modifier",
+        "description": "Fictional simulated organizational preference; not a claim about the real organization."
+      }
+    ]
+  },
+  "officialScore": {
+    "min": 1,
+    "max": 10,
+    "decimalPlaces": 3
+  },
+  "judging": {
+    "model": "hybrid-semi-standardized",
+    "baselineWeightsCustomizable": true,
+    "judgeDiscretion": "moderate",
+    "numericalDiscretionStatus": "provisional",
+    "events": [
+      {
+        "id": "swimsuit",
+        "name": "Swimsuit",
+        "phases": [
+          "preliminary",
+          "finale"
+        ],
+        "weights": {
+          "runway": 40,
+          "stagePresence": 20,
+          "fitness": 20,
+          "dynamism": 20
+        }
+      },
+      {
+        "id": "eveningGown",
+        "name": "Evening Gown",
+        "phases": [
+          "preliminary",
+          "finale"
+        ],
+        "weights": {
+          "runway": 40,
+          "stagePresence": 20,
+          "wardrobeStyling": 20,
+          "elegance": 20
+        }
+      },
+      {
+        "id": "closedDoorInterview",
+        "name": "Closed-door Interview",
+        "phases": [
+          "preliminary"
+        ],
+        "weights": {
+          "communication": 30,
+          "substance": 30,
+          "authenticity": 30,
+          "quickThinking": 10
+        }
+      },
+      {
+        "id": "onstageInterview",
+        "name": "Onstage Interview",
+        "phases": [
+          "finale"
+        ],
+        "optional": true,
+        "weights": {
+          "communication": 40,
+          "substance": 20,
+          "authenticity": 30,
+          "quickThinking": 10
+        }
+      },
+      {
+        "id": "finalQA",
+        "name": "Final Q&A",
+        "phases": [
+          "finale"
+        ],
+        "repeatable": true,
+        "weights": {
+          "communication": 40,
+          "substance": 20,
+          "authenticity": 20,
+          "quickThinking": 20
+        }
+      },
+      {
+        "id": "finalStatement",
+        "name": "Final Statement",
+        "phases": [
+          "finale"
+        ],
+        "optional": true,
+        "weights": {
+          "communication": 40,
+          "substance": 35,
+          "authenticity": 25
+        }
+      }
+    ]
+  },
+  "prePageantActivities": [
+    "Arrivals and registration",
+    "Official portraits",
+    "Orientation",
+    "Rehearsals",
+    "Cultural excursions",
+    "Media interviews",
+    "Charity and advocacy events"
+  ],
+  "specialAwards": [
+    "Best National Costume",
+    "Miss Congeniality",
+    "Miss Photogenic",
+    "Best in Swimsuit",
+    "Best in Evening Gown"
+  ],
+  "profileFields": [
+    "First name",
+    "Surname",
+    "Age",
+    "Represented country",
+    "Hometown",
+    "Height",
+    "Date of birth",
+    "Occupation",
+    "Educational attainment",
+    "Languages spoken",
+    "Hobbies and interests",
+    "Short biography",
+    "Advocacy",
+    "Field of study",
+    "Previous pageant experience",
+    "Training background",
+    "Modeling experience",
+    "Previous international competition",
+    "Eye color",
+    "Hair color",
+    "Hairstyle"
+  ],
+  "pendingEventProposals": [
+    {
+      "id": "openingStatement",
+      "name": "Opening Statement",
+      "phases": [
+        "finale"
+      ],
+      "optional": true,
+      "weights": {
+        "communication": 40,
+        "substance": 20,
+        "authenticity": 40
+      },
+      "status": "proposed"
+    }
+  ],
+  "generation": {
+    "mode": "shared-potential-with-individual-variation",
+    "tierInfluence": "attribute-dependent",
+    "sameMaximumPotentialForEveryTier": true,
+    "parametersStatus": "undecided"
+  },
+  "visibility": "configurable"
+}

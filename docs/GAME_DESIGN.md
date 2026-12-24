@@ -1,0 +1,111 @@
+# Miss Universe Simulator — Living Game Design Document
+
+**Status:** V1 design foundation; not a playable release. This is an unofficial fan-made simulation of fictional delegates, using original game mechanics. No affiliation with the real pageant organization is claimed. All ratings, institutional preferences, and judging formulas are fictional simulation rules, not factual assessments of any real delegation, contestant, or organization.
+
+## 1. Scope and player experience (agreed)
+
+- V1 focuses on one international edition, beginning after national selections have already occurred. The national pageant system is outside the playable scope.
+- Long-term ambition: persistent pageant universe, with national competitions and franchise management, evolving delegation strength, and historical records.
+- The player configures an edition extensively before the pageant and observes the autonomous competition afterward (spectator mode). The simulator determines results.
+- Full arrivals-to-crowning experience; adjustable pace with event-by-event, day-by-day and skip options. Skipping should still simulate intervening events.
+- Edition settings should support participating delegations, year, host, phases and elimination formats, scoring rules, judging and information visibility.
+- Browser-first HTML/CSS/JavaScript, JSON configuration and data, compatible with GitHub Pages. Local saves and import/export are future implementation tasks.
+- Public perception may differ from official results. Visibility settings can show attributes, scores and predictions live, descriptively, after coronation, or hide them; visibility itself must not affect results.
+
+## 2. Delegations (agreed)
+
+The user provided the exact set of 171 unique delegation labels and six tier assignments. See [delegations.json](../data/delegations.json). Counts: Diamond 5, Gold 9, Silver 6, Green 18, Orange 41, Red 92.
+
+Tiers serve two purposes: influence the consistency of contestant generation and determine the Sash Factor attribute. Every tier has the same maximum attainable potential; no tier is guaranteed to place or excluded from winning. The tier is a fictional pageant-system reputation/preparation parameter, not a claim that nationality determines innate ability. All labels are retained as supplied, including territories and separate delegations. Congo and Persia need identity clarification before linking flags and name/hometown data; no country codes have been assumed.
+
+## 3. Contestant profiles (agreed)
+
+The 21 selected profile fields are recorded in [game-rules.json](../data/game-rules.json): First name, Surname, Age, Represented country, Hometown, Height, Date of birth, Occupation, Educational attainment, Languages spoken, Hobbies and interests, Short biography, Advocacy, Field of study, Previous pageant experience, Training background, Modeling experience, Previous international competition, Eye color, Hair color, Hairstyle.
+
+Profiles must be fictional and coherent; age computed from birth date and edition date, realistic relationships between educational background, occupation and experience, culturally appropriate naming conventions, and biographies assembled from profile facts. Physical appearance and biographical fields must not automatically determine skill scores. Portraits are not required by the current profile spec.
+
+### Generation architecture (agreed principle; numerical parameters open)
+
+Option B: generate an overall individual potential, then individual strengths and weaknesses around it. Delegation tier influences preparation and resource-dependent attributes more than individual traits; all tiers can generate exceptional contestants. Do not evaluate nationality as innate talent. Use shared potential plus individual variation, not independent uniform random attributes.
+
+Proposed sensitivity (not locked): high = Runway, Stage Presence, Elegance, Wardrobe/Styling; moderate = Dynamism, Fitness, Communication, Quick Thinking, Composure; low = Substance, Authenticity. Proposed preparation averages 88, 84, 80, 76, 72, 68 in descending tier order, with wider variation for lower tiers. These are test values, not runtime rules. Exact distributions, correlations, bounds and generated archetypes vs emergent profiles are open. Sash Factor is inherited from tier, Popularity and Organizational Favor should be initialized separately and evolve through the pageant.
+
+## 4. Fourteen principal attributes (agreed)
+
+Ratings use 0–100. Ten scoring attributes (nine personal plus Wardrobe/Styling) and four modifiers. Momentum is incorporated into current Composure rather than creating another principal attribute.
+
+| # | Attribute | Role | Definition |
+|---:|---|---|---|
+| 1 | Runway | personal-scoring | Walking technique, posture, posing, turns and movement execution. |
+| 2 | Stage Presence | personal-scoring | Command of attention, charisma and projection. |
+| 3 | Fitness | personal-scoring | Abstract physical presentation and conditioning; not derived from body measurements or health metrics. |
+| 4 | Dynamism | personal-scoring | Energy, vitality, fluidity and expressiveness. |
+| 5 | Elegance | personal-scoring | Grace, sophistication and refinement. |
+| 6 | Communication | personal-scoring | Articulation, clarity, eloquence and effectiveness of delivery. |
+| 7 | Substance | personal-scoring | Depth, relevance, knowledge and meaningfulness of responses. |
+| 8 | Authenticity | personal-scoring | Sincerity, individuality and genuineness. |
+| 9 | Quick Thinking | personal-scoring | Ability to formulate effective responses spontaneously. |
+| 10 | Wardrobe/Styling | external-scoring | Quality, suitability and coordination of wardrobe and styling. |
+| 11 | Composure | personal-modifier | Mental resilience; current composure modifies overall performance without changing underlying criteria. |
+| 12 | Sash Factor | background-modifier | Delegation reputation; derived from competitive tier. |
+| 13 | Popularity | public-modifier | Public recognition, enthusiasm and support for the individual delegate. |
+| 14 | Organizational Favor | institutional-modifier | Fictional simulated organizational preference; not a claim about the real organization. |
+
+Fitness is an abstract fictional competition-presentation parameter and does not use height, weight, BMI, or advice about dieting. Wardrobe/Styling is a resource/presentation rating, distinct from personal abilities.
+
+## 5. Competitive events and baseline judging (agreed)
+
+The judge model is hybrid and semi-standardized: event criteria determine the official baseline weights; individual judges may vary priorities within allowed bounds, while keeping their weights valid. Baseline weights should be configurable. The preferred moderate discretion was discussed with a provisional ±5 percentage-point bound; exact judge characteristics, discretion levels, aggregation and tie-breaks are open.
+
+Closed-door interview philosophy: equally value the individual and suitability as a titleholder; the later streamlined approved weights supersede the original nine-criterion numerical rubric. No additional separate 50/50 numeric aggregation is implemented at this stage.
+
+| Event | Phase(s) | Default weights |
+|---|---|---|
+| Swimsuit | preliminary, finale | Runway 40%; Stage Presence 20%; Fitness 20%; Dynamism 20% |
+| Evening Gown | preliminary, finale | Runway 40%; Stage Presence 20%; Wardrobe/Styling 20%; Elegance 20% |
+| Closed-door Interview | preliminary | Communication 30%; Substance 30%; Authenticity 30%; Quick Thinking 10% |
+| Onstage Interview | finale | Communication 40%; Substance 20%; Authenticity 30%; Quick Thinking 10% |
+| Final Q&A | finale | Communication 40%; Substance 20%; Authenticity 20%; Quick Thinking 20% |
+| Final Statement | finale | Communication 40%; Substance 35%; Authenticity 25% |
+
+The four modifiers are excluded from baseline criterion weights. Official competition scores should eventually be displayed on a 1–10 scale to three decimal places. Internal performance is 0–100. Rounding, floor/clamp order, score carryover, judge aggregation and ties remain open. The baseline module calculates only the weighted internal performance, not an official judge score.
+
+Onstage Interview is an optional historical-style event; Final Statement is optional. Opening Statement was discussed as another optional historical-style round (proposed Communication 40%, Substance 20%, Authenticity 40%), awaiting confirmation. Distinguish prepared statements, impromptu topics, and Q&A; multiple Q&A rounds may be supported. Modern core format is swimsuit, evening gown and Q&A. Exact advancement counts and whether scores reset/carry are configurable design tasks.
+
+## 6. Modifiers (agreed identities and roles; formulas open)
+
+- **Composure (personal):** Base Composure is persistent; Current Composure changes due to events, pressure and momentum. Only Current Composure changes the overall performance; underlying criterion ratings never change merely because of temporary composure. Provisional multiplier 0.70 + 0.004 × current composure gives −30% at 0, neutral at 75, +10% at 100. Event changes, recovery toward base, caps and magnitude require balancing.
+- **Sash Factor (background):** tier-derived reputation. Provisional tier ratings Diamond 100, Gold 80, Silver 60, Green 40, Orange 20, Red 0 and maximum +2% influence; neither mapping nor influence is finalized.
+- **Popularity (public):** dynamic individual public support, not the same as delegation reputation. Provisional positive influence up to +1%; direct effect/configuration open.
+- **Organizational Favor (institutional):** dynamic fictional preference of the simulated organization, independent of real-world assertions. Provisional −1% to +1% centered at 50; direct effect/configuration open.
+
+Avoid double-counting: tier influences generation once, not a second training bonus in judging; popularity and favor must not simply duplicate sash. Momentum affects Current Composure instead of directly scoring. Performance variation is an event-level random calculation, not a permanent attribute. All four modifier formulas and exact order remain to be finalized; this initial code intentionally does not apply them. Keep optional influence configurable to support merit-only judging.
+
+## 7. Pageant journey and awards (agreed event list)
+
+Pre-pageant activities: Arrivals and registration; Official portraits; Orientation; Rehearsals; Cultural excursions; Media interviews; Charity and advocacy events. These should support narrative, public perception and temporary condition changes, normally without direct official scoring.
+
+Special awards: Best National Costume; Miss Congeniality; Miss Photogenic; Best in Swimsuit; Best in Evening Gown. Proposed selection methods: national costume dedicated evaluation; congeniality peer voting; photogenic portrait evaluation; swimsuit and evening gown awards use selected event scores. Award selection rules are not locked and awards should generally be separate from elimination.
+
+Recommended timeline: arrivals and registration; orientation/portraits; official activities and rehearsals; preliminaries; coronation night; post-pageant results and history.
+
+## 8. Development plan
+
+This first checkpoint adds the agreed rules and roster, and a dependency-free JavaScript baseline performance function. The underlying engine remains unfinished; no website or GitHub Pages activation yet.
+
+Next:
+1. Build procedural attribute generation and statistical test harness; calibrate tier means, spreads and correlations. Confirm archetype choice and country-specific biographical datasets.
+2. Implement and balance the four modifiers; avoid runaway momentum and cap-related ties.
+3. Implement judge preferences, score variation, aggregation, tie-breaking and configurable competition formats.
+4. Build progression, awards, savings, and original user interface. Test end-to-end across formats, and publish when ready.
+5. Maintain this document as decisions change; keep proposed values separate from approved configuration and write regression tests.
+
+## 9. Open decisions checklist
+
+- [ ] Exact generation distributions, tier sensitivity and archetypes.
+- [ ] Identity/flag/name data for Congo and Persia; country-specific generated name and hometown datasets.
+- [ ] Opening Statement inclusion and weights; prepared versus impromptu statements.
+- [ ] All modifier curves, strength and calculation order; Sash Factor numeric mapping.
+- [ ] Judge scoring characteristics, number of judges, allowed discretion, aggregation and scoring floor/rounding.
+- [ ] Default example edition format, preliminary weighting, score resets or carryover, advancement rules, ties and award mechanics.
+- [ ] Event frequency, changes in Composure/Popularity/Organizational Favor, visibility presets, saving/export, visual design.
