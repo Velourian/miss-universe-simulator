@@ -87,7 +87,15 @@ Pre-pageant activities: Arrivals and registration; Official portraits; Orientati
 
 Special awards: Best National Costume; Miss Congeniality; Miss Photogenic; Best in Swimsuit; Best in Evening Gown. Proposed selection methods: national costume dedicated evaluation; congeniality peer voting; photogenic portrait evaluation; swimsuit and evening gown awards use selected event scores. Award selection rules are not locked and awards should generally be separate from elimination.
 
-Recommended timeline: arrivals and registration; orientation/portraits; official activities and rehearsals; preliminaries; coronation night; post-pageant results and history.
+### Default edition format (confirmed event order)
+
+1. Pre-pageant: all seven agreed activities.
+2. Private closed-door interviews take place before the preliminary show.
+3. Preliminary show: Swimsuit, Evening Gown, and National Costume. National Costume is award-only (Best National Costume); it must never contribute to main competition qualification or placements in the default format.
+4. Coronation night: Top 20 Swimsuit → Top 10 Evening Gown → Top 5 Q&A → crowning (winner and four runners-up).
+5. Post-pageant results and history.
+
+Interview, swimsuit and evening gown are the proposed Top 20 qualification inputs, with exact weighting yet to be confirmed. Whether scores carry between finale rounds, reset, or aggregate for the final ranking remains undecided. The default format does not disable other optional events or custom formats. See the defaultEditionFormat configuration in [game-rules.json](../data/game-rules.json).
 
 ## 8. Development plan
 
@@ -107,5 +115,5 @@ Next:
 - [ ] Opening Statement inclusion and weights; prepared versus impromptu statements.
 - [ ] All modifier curves, strength and calculation order; Sash Factor numeric mapping.
 - [ ] Judge scoring characteristics, number of judges, allowed discretion, aggregation and scoring floor/rounding.
-- [ ] Default example edition format, preliminary weighting, score resets or carryover, advancement rules, ties and award mechanics.
+- [ ] Preliminary qualification weighting, score resets or carryover, advancement rules, ties and remaining award mechanics (default event sequence and National Costume award-only status confirmed).
 - [ ] Event frequency, changes in Composure/Popularity/Organizational Favor, visibility presets, saving/export, visual design.

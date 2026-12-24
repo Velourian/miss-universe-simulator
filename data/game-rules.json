@@ -251,5 +251,102 @@
     "attributeStrengths": "emergent-no-preassigned-archetypes",
     "experimentFile": "data/generation-experiment.json"
   },
-  "visibility": "configurable"
+  "visibility": "configurable",
+  "defaultEditionFormat": {
+    "status": "confirmed-event-sequence-advancement-scoring-pending",
+    "prePageant": [
+      {
+        "name": "Arrivals and registration",
+        "kind": "activity"
+      },
+      {
+        "name": "Official portraits",
+        "kind": "activity"
+      },
+      {
+        "name": "Orientation",
+        "kind": "activity"
+      },
+      {
+        "name": "Rehearsals",
+        "kind": "activity"
+      },
+      {
+        "name": "Cultural excursions",
+        "kind": "activity"
+      },
+      {
+        "name": "Media interviews",
+        "kind": "activity"
+      },
+      {
+        "name": "Charity and advocacy events",
+        "kind": "activity"
+      }
+    ],
+    "beforePreliminaryShow": [
+      {
+        "eventId": "closedDoorInterview",
+        "kind": "judged",
+        "participants": "all-delegates"
+      }
+    ],
+    "preliminaryShow": [
+      {
+        "eventId": "swimsuit",
+        "kind": "judged",
+        "participants": "all-delegates"
+      },
+      {
+        "eventId": "eveningGown",
+        "kind": "judged",
+        "participants": "all-delegates"
+      },
+      {
+        "eventId": "nationalCostume",
+        "kind": "award-only",
+        "award": "Best National Costume",
+        "participants": "all-delegates",
+        "affectsMainCompetition": false
+      }
+    ],
+    "finale": [
+      {
+        "eventId": "swimsuit",
+        "participants": 20,
+        "advance": 10
+      },
+      {
+        "eventId": "eveningGown",
+        "participants": 10,
+        "advance": 5
+      },
+      {
+        "eventId": "finalQA",
+        "participants": 5,
+        "advance": null
+      }
+    ],
+    "crowning": {
+      "placements": [
+        "Winner",
+        "1st Runner-up",
+        "2nd Runner-up",
+        "3rd Runner-up",
+        "4th Runner-up"
+      ]
+    },
+    "qualification": {
+      "candidateEvents": [
+        "closedDoorInterview",
+        "swimsuit",
+        "eveningGown"
+      ],
+      "weightsStatus": "pending"
+    },
+    "scoreCarryoverStatus": "pending",
+    "awardOnlyEvents": [
+      "nationalCostume"
+    ]
+  }
 }

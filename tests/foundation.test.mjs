@@ -25,4 +25,17 @@ assert.throws(() => baselinePerformance({}, { runway: 100 }));
 assert.throws(() => baselinePerformance({ runway: 101 }, { runway: 100 }));
 assert.throws(() => baselinePerformance({ runway: 50 }, { runway: 99 }));
 assert.throws(() => baselinePerformance({ runway: 50 }, { runway: -1 }));
+
+const format = config.defaultEditionFormat;
+assert.equal(format.prePageant.length, 7);
+assert.deepEqual(format.beforePreliminaryShow.map(e => e.eventId), ["closedDoorInterview"]);
+assert.deepEqual(format.preliminaryShow.map(e => e.eventId), ["swimsuit", "eveningGown", "nationalCostume"]);
+const costume = format.preliminaryShow.find(e => e.eventId === "nationalCostume");
+assert.equal(costume.kind, "award-only");
+assert.equal(costume.affectsMainCompetition, false);
+assert.equal(costume.award, "Best National Costume");
+assert.ok(!format.qualification.candidateEvents.includes("nationalCostume"));
+assert.deepEqual(format.finale.map(e => [e.eventId, e.participants, e.advance]), [["swimsuit", 20, 10], ["eveningGown", 10, 5], ["finalQA", 5, null]]);
+assert.equal(format.crowning.placements.length, 5);
+
 console.log("Design foundation checks passed.");
