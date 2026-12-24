@@ -4,7 +4,9 @@
   "attributes": {
     "scale": {
       "min": 0,
-      "max": 100
+      "max": 100,
+      "step": 1,
+      "unit": "tenths-of-visible-rating"
     },
     "items": [
       {
@@ -91,10 +93,16 @@
         "role": "institutional-modifier",
         "description": "Fictional simulated organizational preference; not a claim about the real organization."
       }
-    ]
+    ],
+    "displayScale": {
+      "min": 0,
+      "max": 10,
+      "decimalPlaces": 1,
+      "divisor": 10
+    }
   },
   "officialScore": {
-    "min": 1,
+    "min": 0,
     "max": 10,
     "decimalPlaces": 3
   },
@@ -186,7 +194,13 @@
           "authenticity": 25
         }
       }
-    ]
+    ],
+    "individualScore": {
+      "min": 0,
+      "max": 10,
+      "proposedDecimalPlaces": 1,
+      "precisionStatus": "provisional"
+    }
   },
   "prePageantActivities": [
     "Arrivals and registration",

@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { baselinePerformance } from "../src/scoring.mjs";
+import { formatAttributeRating } from "../src/ratings.mjs";
 
 const config = JSON.parse(readFileSync(new URL("../data/game-rules.json", import.meta.url), "utf8"));
 const roster = JSON.parse(readFileSync(new URL("../data/delegations.json", import.meta.url), "utf8"));
@@ -42,4 +43,11 @@ assert.equal(format.qualification.aggregation, "arithmetic-mean");
 assert.deepEqual(format.qualification.relativeWeights, { closedDoorInterview: 1, swimsuit: 1, eveningGown: 1 });
 assert.equal(format.scoreCarryover, "reset");
 assert.ok(format.finale.every(round => round.includePreviousRoundScores === false));
+assert.deepEqual(config.attributes.scale, { min: 0, max: 100, step: 1, unit: "tenths-of-visible-rating" });
+assert.deepEqual(config.attributes.displayScale, { min: 0, max: 10, decimalPlaces: 1, divisor: 10 });
+assert.deepEqual(config.officialScore, { min: 0, max: 10, decimalPlaces: 3 });
+for (let i=0; i<=100; i++) assert.equal(formatAttributeRating(i), (i/10).toFixed(1));
+assert.throws(() => formatAttributeRating(101));
+assert.throws(() => formatAttributeRating(-1));
+assert.throws(() => formatAttributeRating(9.4));
 console.log("Design foundation checks passed.");

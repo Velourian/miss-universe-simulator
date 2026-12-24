@@ -32,7 +32,7 @@ Proposed sensitivity (not locked): high = Runway, Stage Presence, Elegance, Ward
 
 ## 4. Fourteen principal attributes (agreed)
 
-Ratings use 0–100. Ten scoring attributes (nine personal plus Wardrobe/Styling) and four modifiers. Momentum is incorporated into current Composure rather than creating another principal attribute.
+Ratings are stored as exact whole numbers from 0–100 (each represents one tenth of a visible rating). Display all contestant and modifier attributes on a 0.0–10.0 scale with one decimal place; 94 is displayed as 9.4. This retains 101 possible ratings and the original generation experiments without changing their probabilities. Ten scoring attributes (nine personal plus Wardrobe/Styling) and four modifiers. Momentum is incorporated into current Composure rather than creating another principal attribute.
 
 | # | Attribute | Role | Definition |
 |---:|---|---|---|
@@ -68,7 +68,7 @@ Closed-door interview philosophy: equally value the individual and suitability a
 | Final Q&A | finale | Communication 40%; Substance 20%; Authenticity 20%; Quick Thinking 20% |
 | Final Statement | finale | Communication 40%; Substance 35%; Authenticity 25% |
 
-The four modifiers are excluded from baseline criterion weights. Official competition scores should eventually be displayed on a 1–10 scale to three decimal places. Internal performance is 0–100. Rounding, floor/clamp order, judge aggregation and ties remain open. Score reset is confirmed for the default format. The baseline module calculates only the weighted internal performance, not an official judge score.
+The four modifiers are excluded from baseline criterion weights. Official competition scores use a 0–10 scale and three displayed decimal places. The individual judges' 0–10 scoring scale is agreed in principle; one-decimal precision is a proposal pending panel design. Internal baseline performance is 0–100 (tenths of the 0–10 scale). Modifier arithmetic, floor/clamp order, judge aggregation, exact comparison and ties remain open; round only as required by the chosen scoring rules. Score reset is confirmed for the default format. The baseline module calculates only the weighted internal performance, not an official judge score.
 
 Onstage Interview is an optional historical-style event; Final Statement is optional. Opening Statement was discussed as another optional historical-style round (proposed Communication 40%, Substance 20%, Authenticity 40%), awaiting confirmation. Distinguish prepared statements, impromptu topics, and Q&A; multiple Q&A rounds may be supported. Modern core format is swimsuit, evening gown and Q&A. Exact advancement counts and whether scores reset/carry are configurable design tasks.
 
