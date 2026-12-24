@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "status": "provisional-balancing-experiment",
+  "panelSize": 7,
+  "criterionDeviationMaxPercentagePoints": 5,
+  "leniencyOffsetMaxScorePoints": 0.3,
+  "inconsistencyAmplitudeMinScorePoints": 0.05,
+  "inconsistencyAmplitudeMaxScorePoints": 0.25,
+  "individualDecimalPlaces": 1,
+  "aggregateDecimalPlaces": 3,
+  "aggregation": "arithmetic-mean"
+}

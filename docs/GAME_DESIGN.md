@@ -68,6 +68,8 @@ Closed-door interview philosophy: equally value the individual and suitability a
 | Final Q&A | finale | Communication 40%; Substance 20%; Authenticity 20%; Quick Thinking 20% |
 | Final Statement | finale | Communication 40%; Substance 35%; Authenticity 25% |
 
+Panel composition is configurable (confirmed): same panel across closed-door interview, preliminary competitions and finale by default, or distinct preliminary and finale panels. The initial [judging experiment](../data/judging-experiment.json) uses seven procedurally generated judges, each with persistent criterion preferences, a leniency offset (±0.3 score points), and a per-ballot uniform inconsistency range (judge-specific amplitude from 0.05 to 0.25 score points). Individual weights differ by at most 5 percentage points, sum to 100, and do not activate zero-weight criteria. Individual ballots are stored in exact integer tenths and the arithmetic mean displayed to three decimal places. Panel size, numerical preferences, scoring precision, and aggregation remain provisional. The isolated [judging module](../src/judging.mjs) does not yet apply contestants' modifiers or common event-level performance variation. A seeded test assessed all 171 fictional generated delegates across all six competitive event profiles (1,026 evaluations, 7,182 ballots), verified both panel arrangements, score bounds, valid weight totals, deterministic panels and score aggregation.
+
 The four modifiers are excluded from baseline criterion weights. Official competition scores use a 0–10 scale and three displayed decimal places. The individual judges' 0–10 scoring scale is agreed in principle; one-decimal precision is a proposal pending panel design. Internal baseline performance is 0–100 (tenths of the 0–10 scale). Modifier arithmetic, floor/clamp order, judge aggregation, exact comparison and ties remain open; round only as required by the chosen scoring rules. Score reset is confirmed for the default format. The baseline module calculates only the weighted internal performance, not an official judge score.
 
 Onstage Interview is an optional historical-style event; Final Statement is optional. Opening Statement was discussed as another optional historical-style round (proposed Communication 40%, Substance 20%, Authenticity 40%), awaiting confirmation. Distinguish prepared statements, impromptu topics, and Q&A; multiple Q&A rounds may be supported. Modern core format is swimsuit, evening gown and Q&A. Exact advancement counts and whether scores reset/carry are configurable design tasks.
@@ -104,7 +106,7 @@ This first checkpoint adds the agreed rules and roster, and a dependency-free Ja
 Next:
 1. Calibrate the experimental procedural competitive-attribute generator and statistical test harness. Confirm tier means, spreads and correlations, then build country-specific biographical datasets.
 2. Implement and balance the four modifiers; avoid runaway momentum and cap-related ties.
-3. Implement judge preferences, score variation, aggregation, tie-breaking and configurable competition formats.
+3. Calibrate the experimental judge preferences and aggregation, then implement contestant performance variation, tie-breaking and configurable competition formats.
 4. Build progression, awards, savings, and original user interface. Test end-to-end across formats, and publish when ready.
 5. Maintain this document as decisions change; keep proposed values separate from approved configuration and write regression tests.
 

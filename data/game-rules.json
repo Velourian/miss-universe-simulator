@@ -200,7 +200,17 @@
       "max": 10,
       "proposedDecimalPlaces": 1,
       "precisionStatus": "provisional"
-    }
+    },
+    "panelComposition": {
+      "default": "same",
+      "options": [
+        "same",
+        "separate"
+      ],
+      "status": "confirmed"
+    },
+    "experimentFile": "data/judging-experiment.json",
+    "panelSizeStatus": "provisional"
   },
   "prePageantActivities": [
     "Arrivals and registration",
