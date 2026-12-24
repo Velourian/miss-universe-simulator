@@ -417,7 +417,11 @@
       }
     },
     "composure": {
-      "status": "curve-pending"
+      "status": "confirmed-default",
+      "curve": "piecewise-linear",
+      "minModifierBasisPoints": -3000,
+      "maxModifierBasisPoints": 500,
+      "source": "current-composure"
     },
     "popularity": {
       "status": "curve-pending"

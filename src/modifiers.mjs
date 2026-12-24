@@ -7,3 +7,21 @@ export function sashFactorForTier(tier, rule) {
       !Number.isInteger(modifierBasisPoints)) throw new RangeError("Invalid sash rule");
   return {ratingTenths, modifierBasisPoints, modifierRate: modifierBasisPoints / 10000};
 }
+
+// Piecewise-linear confirmed Composure curve, applied to current rather than
+// base composure. Rating arguments are exact stored integer tenths.
+export function composureModifierRate(currentComposureTenths, modifierRules) {
+  if (!Number.isInteger(currentComposureTenths) || currentComposureTenths < 0 ||
+      currentComposureTenths > 100) throw new RangeError("Invalid current composure rating");
+  const neutral = modifierRules?.neutralRatingTenths;
+  const min = modifierRules?.composure?.minModifierBasisPoints;
+  const max = modifierRules?.composure?.maxModifierBasisPoints;
+  if (!Number.isInteger(neutral) || neutral <= 0 || neutral >= 100 ||
+      !Number.isInteger(min) || min > 0 || !Number.isInteger(max) || max < 0) {
+    throw new RangeError("Invalid composure curve");
+  }
+  const basisPoints = currentComposureTenths === neutral ? 0 :
+    currentComposureTenths < neutral ? min * (neutral-currentComposureTenths)/neutral :
+    max * (currentComposureTenths-neutral)/(100-neutral);
+  return basisPoints / 10000;
+}
