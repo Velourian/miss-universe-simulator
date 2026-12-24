@@ -38,4 +38,8 @@ assert.ok(!format.qualification.candidateEvents.includes("nationalCostume"));
 assert.deepEqual(format.finale.map(e => [e.eventId, e.participants, e.advance]), [["swimsuit", 20, 10], ["eveningGown", 10, 5], ["finalQA", 5, null]]);
 assert.equal(format.crowning.placements.length, 5);
 
+assert.equal(format.qualification.aggregation, "arithmetic-mean");
+assert.deepEqual(format.qualification.relativeWeights, { closedDoorInterview: 1, swimsuit: 1, eveningGown: 1 });
+assert.equal(format.scoreCarryover, "reset");
+assert.ok(format.finale.every(round => round.includePreviousRoundScores === false));
 console.log("Design foundation checks passed.");

@@ -68,7 +68,7 @@ Closed-door interview philosophy: equally value the individual and suitability a
 | Final Q&A | finale | Communication 40%; Substance 20%; Authenticity 20%; Quick Thinking 20% |
 | Final Statement | finale | Communication 40%; Substance 35%; Authenticity 25% |
 
-The four modifiers are excluded from baseline criterion weights. Official competition scores should eventually be displayed on a 1–10 scale to three decimal places. Internal performance is 0–100. Rounding, floor/clamp order, score carryover, judge aggregation and ties remain open. The baseline module calculates only the weighted internal performance, not an official judge score.
+The four modifiers are excluded from baseline criterion weights. Official competition scores should eventually be displayed on a 1–10 scale to three decimal places. Internal performance is 0–100. Rounding, floor/clamp order, judge aggregation and ties remain open. Score reset is confirmed for the default format. The baseline module calculates only the weighted internal performance, not an official judge score.
 
 Onstage Interview is an optional historical-style event; Final Statement is optional. Opening Statement was discussed as another optional historical-style round (proposed Communication 40%, Substance 20%, Authenticity 40%), awaiting confirmation. Distinguish prepared statements, impromptu topics, and Q&A; multiple Q&A rounds may be supported. Modern core format is swimsuit, evening gown and Q&A. Exact advancement counts and whether scores reset/carry are configurable design tasks.
 
@@ -95,7 +95,7 @@ Special awards: Best National Costume; Miss Congeniality; Miss Photogenic; Best 
 4. Coronation night: Top 20 Swimsuit → Top 10 Evening Gown → Top 5 Q&A → crowning (winner and four runners-up).
 5. Post-pageant results and history.
 
-Interview, swimsuit and evening gown are the proposed Top 20 qualification inputs, with exact weighting yet to be confirmed. Whether scores carry between finale rounds, reset, or aggregate for the final ranking remains undecided. The default format does not disable other optional events or custom formats. See the defaultEditionFormat configuration in [game-rules.json](../data/game-rules.json).
+Closed-door interview, preliminary swimsuit and preliminary evening gown contribute equally (exactly 1/3 each) to Top 20 qualification; compute their arithmetic mean without rounding weights to percentages. Default finale scoring resets at each new round: Top 20 Swimsuit determines Top 10; Top 10 Evening Gown determines Top 5; Top 5 Q&A determines all five final placements. Previous scores are retained for results and statistics, but are not part of the next round score. Tie-breaking and judge aggregation remain undecided. The default format does not disable other optional events or custom formats. See the defaultEditionFormat configuration in [game-rules.json](../data/game-rules.json).
 
 ## 8. Development plan
 
@@ -115,5 +115,5 @@ Next:
 - [ ] Opening Statement inclusion and weights; prepared versus impromptu statements.
 - [ ] All modifier curves, strength and calculation order; Sash Factor numeric mapping.
 - [ ] Judge scoring characteristics, number of judges, allowed discretion, aggregation and scoring floor/rounding.
-- [ ] Preliminary qualification weighting, score resets or carryover, advancement rules, ties and remaining award mechanics (default event sequence and National Costume award-only status confirmed).
+- [ ] Judge aggregation, tie-breaking and remaining award mechanics (default event sequence, equal preliminary weighting, finale score reset and National Costume award-only status confirmed).
 - [ ] Event frequency, changes in Composure/Popularity/Organizational Favor, visibility presets, saving/export, visual design.

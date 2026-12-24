@@ -253,7 +253,7 @@
   },
   "visibility": "configurable",
   "defaultEditionFormat": {
-    "status": "confirmed-event-sequence-advancement-scoring-pending",
+    "status": "confirmed-default-format-tie-breaks-and-judging-pending",
     "prePageant": [
       {
         "name": "Arrivals and registration",
@@ -314,17 +314,20 @@
       {
         "eventId": "swimsuit",
         "participants": 20,
-        "advance": 10
+        "advance": 10,
+        "includePreviousRoundScores": false
       },
       {
         "eventId": "eveningGown",
         "participants": 10,
-        "advance": 5
+        "advance": 5,
+        "includePreviousRoundScores": false
       },
       {
         "eventId": "finalQA",
         "participants": 5,
-        "advance": null
+        "advance": null,
+        "includePreviousRoundScores": false
       }
     ],
     "crowning": {
@@ -342,11 +345,18 @@
         "swimsuit",
         "eveningGown"
       ],
-      "weightsStatus": "pending"
+      "weightsStatus": "confirmed",
+      "aggregation": "arithmetic-mean",
+      "relativeWeights": {
+        "closedDoorInterview": 1,
+        "swimsuit": 1,
+        "eveningGown": 1
+      }
     },
-    "scoreCarryoverStatus": "pending",
+    "scoreCarryoverStatus": "confirmed",
     "awardOnlyEvents": [
       "nationalCostume"
-    ]
+    ],
+    "scoreCarryover": "reset"
   }
 }
