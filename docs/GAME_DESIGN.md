@@ -74,14 +74,14 @@ The four modifiers are excluded from baseline criterion weights. Official compet
 
 Onstage Interview is an optional historical-style event; Final Statement is optional. Opening Statement was discussed as another optional historical-style round (proposed Communication 40%, Substance 20%, Authenticity 40%), awaiting confirmation. Distinguish prepared statements, impromptu topics, and Q&A; multiple Q&A rounds may be supported. Modern core format is swimsuit, evening gown and Q&A. Exact advancement counts and whether scores reset/carry are configurable design tasks.
 
-## 6. Modifiers (agreed identities and roles; formulas open)
+## 6. Modifiers (neutral point and sash table confirmed; remaining curves open)
 
-- **Composure (personal):** Base Composure is persistent; Current Composure changes due to events, pressure and momentum. Only Current Composure changes the overall performance; underlying criterion ratings never change merely because of temporary composure. Provisional multiplier 0.70 + 0.004 × current composure gives −30% at 0, neutral at 75, +10% at 100. Event changes, recovery toward base, caps and magnitude require balancing.
-- **Sash Factor (background):** tier-derived reputation. Provisional tier ratings Diamond 100, Gold 80, Silver 60, Green 40, Orange 20, Red 0 and maximum +2% influence; neither mapping nor influence is finalized.
-- **Popularity (public):** dynamic individual public support, not the same as delegation reputation. Provisional positive influence up to +1%; direct effect/configuration open.
+- **Composure (personal):** Base Composure is persistent; Current Composure changes due to events, pressure and momentum. Only Current Composure changes the overall performance; underlying criterion ratings never change merely because of temporary composure. All four modifiers are bidirectional and have a neutral rating of 5.0 (50 stored tenths). The earlier Composure curve with neutral 7.5 is superseded; the new curve and effect limits are open. Event changes, recovery toward base, caps and magnitude require balancing.
+- **Sash Factor (background):** tier-derived reputation. Confirmed default tier mapping: Diamond 10.0 / +0.50%, Gold 8.0 / +0.25%, Silver 6.0 / 0.00%, Green 4.0 / 0.00%, Orange 2.0 / −0.25%, Red 0.0 / −0.50%. The two middle tiers are neutral, intentionally. Sash rating is inherited and fixed in an edition. The modifier is a relative adjustment to the score (0.50% corresponds to a factor of 1.005), not an increase of 0.50 score points. Exact values are stored in integer basis points.
+- **Popularity (public):** dynamic individual public support, not the same as delegation reputation. Provisional symmetric range −0.5% to +0.5% was discussed; exact curve/configuration open.
 - **Organizational Favor (institutional):** dynamic fictional preference of the simulated organization, independent of real-world assertions. Provisional −1% to +1% centered at 50; direct effect/configuration open.
 
-Avoid double-counting: tier influences generation once, not a second training bonus in judging; popularity and favor must not simply duplicate sash. Momentum affects Current Composure instead of directly scoring. Performance variation is an event-level random calculation, not a permanent attribute. All four modifier formulas and exact order remain to be finalized; this initial code intentionally does not apply them. Keep optional influence configurable to support merit-only judging.
+Avoid double-counting: tier influences generation once, not a second training bonus in judging; popularity and favor must not simply duplicate sash. Momentum affects Current Composure instead of directly scoring. Performance variation is an event-level random calculation, not a permanent attribute. The sash table and universal neutral point are confirmed; the other three curves and exact application order remain to be finalized. The scoring engine does not yet apply any modifiers. Keep optional influence configurable to support merit-only judging.
 
 ## 7. Pageant journey and awards (agreed event list)
 
@@ -115,7 +115,7 @@ Next:
 - [ ] Exact generation distributions and tier sensitivity (emergent strengths are confirmed).
 - [ ] Identity/flag/name data for Congo and Persia; country-specific generated name and hometown datasets.
 - [ ] Opening Statement inclusion and weights; prepared versus impromptu statements.
-- [ ] All modifier curves, strength and calculation order; Sash Factor numeric mapping.
+- [ ] Remaining modifier curves, strength and calculation order (universal neutral point and Sash Factor mapping confirmed).
 - [ ] Judge scoring characteristics, number of judges, allowed discretion, aggregation and scoring floor/rounding.
 - [ ] Judge aggregation, tie-breaking and remaining award mechanics (default event sequence, equal preliminary weighting, finale score reset and National Costume award-only status confirmed).
 - [ ] Event frequency, changes in Composure/Popularity/Organizational Favor, visibility presets, saving/export, visual design.

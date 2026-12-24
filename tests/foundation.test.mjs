@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { baselinePerformance } from "../src/scoring.mjs";
 import { formatAttributeRating } from "../src/ratings.mjs";
+import { sashFactorForTier } from "../src/modifiers.mjs";
 
 const config = JSON.parse(readFileSync(new URL("../data/game-rules.json", import.meta.url), "utf8"));
 const roster = JSON.parse(readFileSync(new URL("../data/delegations.json", import.meta.url), "utf8"));
@@ -50,4 +51,15 @@ for (let i=0; i<=100; i++) assert.equal(formatAttributeRating(i), (i/10).toFixed
 assert.throws(() => formatAttributeRating(101));
 assert.throws(() => formatAttributeRating(-1));
 assert.throws(() => formatAttributeRating(9.4));
+assert.equal(config.modifierRules.neutralRatingTenths, 50);
+assert.equal(config.modifierRules.direction, "bidirectional");
+for (const [tier, ratingTenths, modifierBasisPoints] of [
+  ["diamond",100,50],["gold",80,25],["silver",60,0],
+  ["green",40,0],["orange",20,-25],["red",0,-50]
+]) {
+  assert.deepEqual(sashFactorForTier(tier, config.modifierRules.sashFactor), {
+    ratingTenths, modifierBasisPoints, modifierRate:modifierBasisPoints/10000
+  });
+}
+assert.throws(() => sashFactorForTier("unknown",config.modifierRules.sashFactor));
 console.log("Design foundation checks passed.");

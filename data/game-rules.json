@@ -382,5 +382,49 @@
       "nationalCostume"
     ],
     "scoreCarryover": "reset"
+  },
+  "modifierRules": {
+    "neutralRatingTenths": 50,
+    "neutralRatingStatus": "confirmed-default",
+    "direction": "bidirectional",
+    "sashFactor": {
+      "status": "confirmed-default",
+      "byTier": {
+        "diamond": {
+          "ratingTenths": 100,
+          "modifierBasisPoints": 50
+        },
+        "gold": {
+          "ratingTenths": 80,
+          "modifierBasisPoints": 25
+        },
+        "silver": {
+          "ratingTenths": 60,
+          "modifierBasisPoints": 0
+        },
+        "green": {
+          "ratingTenths": 40,
+          "modifierBasisPoints": 0
+        },
+        "orange": {
+          "ratingTenths": 20,
+          "modifierBasisPoints": -25
+        },
+        "red": {
+          "ratingTenths": 0,
+          "modifierBasisPoints": -50
+        }
+      }
+    },
+    "composure": {
+      "status": "curve-pending"
+    },
+    "popularity": {
+      "status": "curve-pending"
+    },
+    "organizationalFavor": {
+      "status": "curve-pending"
+    },
+    "applicationOrderStatus": "pending"
   }
 }
